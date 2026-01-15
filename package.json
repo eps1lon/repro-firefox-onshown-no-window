@@ -1,0 +1,16 @@
+{
+  "name": "repro-firefox-onshown-no-window",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "web-ext build --overwrite-dest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.25.0",
+  "dependencies": {
+    "web-ext": "^9.2.0"
+  }
+}
