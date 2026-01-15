@@ -1,6 +1,6 @@
 # Repro for missing `window` object in `ExtensionSidebarPane.onShown` callback in Firefox
 
-Repro for TODO insert Bugzilla link.
+Repro for https://bugzilla.mozilla.org/show_bug.cgi?id=2010549.
 `ExtensionSidebarPane.onShown` callback in Firefox DevTools does not receive a `window` object despite `setPage` being called.
 
 ## Steps to reproduce
